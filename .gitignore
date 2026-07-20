@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais
+venv/
+.venv/
+env/
+ENV/
+
+# Empacotamento
+build/
+dist/
+*.egg-info/
+
+# Editores / IDE
+.vscode/
+.idea/
+*.swp
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# Saídas geradas pelo desenhar_estrutura_y.py (reproduzíveis a partir do JSON de pontos)
+imagens/*_y.png
+imagens/*_y.jpg
+videos/*_y.mp4
+
+# Binários grandes (vídeos brutos e pesos do modelo) - mantidos só localmente
+videos/*.mp4
+model/*.pt
